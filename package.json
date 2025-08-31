@@ -46,7 +46,8 @@
     "@jridgewell/remapping": "catalog:prod",
     "acorn": "catalog:prod",
     "picomatch": "catalog:prod",
-    "webpack-virtual-modules": "catalog:prod"
+    "webpack-virtual-modules": "catalog:prod",
+    "@parcel/plugin": "catalog:prod"
   },
   "devDependencies": {
     "@antfu/eslint-config": "catalog:",
